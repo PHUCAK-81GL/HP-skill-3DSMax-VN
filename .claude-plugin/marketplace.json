@@ -1,0 +1,5 @@
+{
+  "name": "hp-3dsmax",
+  "owner": {"name": "Nguyen Huu Phuc"},
+  "plugins": [{"name": "hp-3dsmax", "source": "./", "description": "Bộ skill 3ds Max tiếng Việt"}]
+}
